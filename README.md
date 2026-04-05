@@ -1,6 +1,20 @@
-# tmntcommandershuffler
+# TMNT Turtle Power! Commander Shuffler
 
-Shuffler for all possible combinations of commanders for the MTG preconstructed deck **Teenage Mutant Ninja Turtles Eternal** (`tmc`). Card art is loaded at runtime from [Scryfall](https://scryfall.com/docs/api) (set `tmc`, collector numbers matching card ids).
+Fan made app to get a random commander or set of commanders from all the possible combinations of Legendary Creatures from the preconstructed deck.
+
+Some combinations are illegal since they will have fewer colors in their color identity than the five colors of cards contained in the precon, but if you rule zero this with your friends, you can have a neat experience by playing the deck with a different setup of commander(s) every single time.
+
+This was vibe-coded on a whim and it might be buggy, I welcome any comments / fixes / feedback.
+
+Have fun and... COWABUNGA!
+
+## Disclaimer
+
+TMNT Commander Shuffler is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
+
+---
+
+Card art is loaded at runtime from [Scryfall](https://scryfall.com/docs/api) (set `tmc`, collector numbers matching card ids).
 
 ## Development
 
