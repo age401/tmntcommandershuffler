@@ -3,6 +3,9 @@
 # dependencies
 node_modules/
 
+# Cursor / Claude plugin cache
+.claude/
+
 # Expo
 .expo/
 dist/
@@ -39,3 +42,8 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Distributable binaries (attach via GitHub Releases instead of committing)
+*.apk
+*.aab
+*.ipa
